@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallpaper Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>WallpaperHub</h1>
+
+        <p>
+            Discover Stunning Wallpapers
+            For Desktop & Mobile
+        </p>
+    </header>
+
+    <div class="categories">
+
+        <button class="category-btn active">
+            Nature
+        </button>
+
+        <button class="category-btn">
+            Cars
+        </button>
+
+        <button class="category-btn">
+            Anime
+        </button>
+
+        <button class="category-btn">
+            Space
+        </button>
+
+        <button class="category-btn">
+            Technology
+        </button>
+
+    </div>
+
+    <div id="gallery" class="gallery"></div>
+
+    <div id="loader" class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <div id="previewModal" class="preview-modal">
+
+        <span id="closePreview">&times;</span>
+
+        <img id="previewImage">
+
+    </div>
+
+    <button id="topBtn">⬆</button>
+
+    <footer>
+        <p>© 2026 WallpaperHub | Made with ❤️ by Mitali</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
